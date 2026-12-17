@@ -1,11 +1,11 @@
 # Last Cookie Excuse: A One-Line Comedy Bout
 
-![make.fun](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47.svg)
-![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/adithyafarhan182-bot/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47-repo/rank.svg)
-![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/adithyafarhan182-bot/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47-repo/reward.svg)
+[![make.fun](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/adithyafarhan182-bot/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47-repo/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/adithyafarhan182-bot/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47-repo/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
-Entry for the make.fun bounty:
-https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47
+Entry for the make.fun bounty
+[Last Cookie Excuse](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47).
 
 Referral: https://make.fun/r/mgwpv082
 
